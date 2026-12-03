@@ -1,0 +1,28 @@
+{
+  "title": "NIGHTMARE",
+  "subtitle": "KEEP YOUR EYES ON GOLD",
+  "mode": "grid",
+  "duration": 28.0,
+  "guess_prompt": "WHERE IS THE GOLD BALL?",
+  "guess_sub": "Only 1% get this first try",
+  "watermark": "",
+  "stages": [
+    {
+      "n_cups": 12,
+      "layout": "grid4x3",
+      "cup_scale": 0.68,
+      "skin": "solid_gloss",
+      "cup_base": [206, 36, 46],
+      "cup_accent": [240, 92, 92],
+      "cup_lid": [242, 244, 248],
+      "ball_rgb": [252, 202, 54],
+      "bg_center": [58, 18, 28],
+      "bg_edge": [18, 6, 10],
+      "num_rgb": [255, 255, 255],
+      "ball_start_slot": 3,
+      "start_swap_dur": 0.68,
+      "end_swap_dur": 0.27,
+      "seed": 1212
+    }
+  ]
+}

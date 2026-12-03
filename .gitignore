@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+**/build/
+*.wav
+*.mp3
+*.log
+qa_keyframes.jpg
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+{
+  "title": "THE SWITCH",
+  "subtitle": "THE BALL JUMPS TO A NEW CUP",
+  "mode": "grid",
+  "duration": 26.0,
+  "guess_prompt": "WHICH CUP HAS GOLD?",
+  "guess_sub": "Comment your number",
+  "watermark": "",
+  "stages": [
+    {
+      "n_cups": 5,
+      "layout": "pyramid5",
+      "cup_scale": 0.90,
+      "skin": "crown",
+      "cup_base": [26, 28, 36],
+      "cup_accent": [244, 192, 54],
+      "cup_lid": [238, 240, 244],
+      "ball_rgb": [252, 202, 54],
+      "bg_center": [54, 46, 18],
+      "bg_edge": [16, 14, 6],
+      "num_rgb": [255, 255, 255],
+      "ball_start_slot": 0,
+      "start_swap_dur": 0.72,
+      "end_swap_dur": 0.30,
+      "twist": "the_switch",
+      "seed": 505
+    }
+  ]
+}
